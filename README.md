@@ -13,7 +13,7 @@ A responsive, dependency-free personal portfolio for **Amanuel Andarge Bekele**,
 - Downloadable CV (`assets/Amanuel_Andarge_Bekele_CV_AScI_2027.pdf`)
 - Light / dark theme toggle with saved preference
 - Mobile navigation, scroll reveal, scroll progress bar, copy-email button
-- Fully responsive layout with reduced-motion support
+- Responsive layout tuned for small phones, tablets, laptops and wide desktops (320px–1920px), with no horizontal overflow and reduced-motion support
 
 ## Files
 
