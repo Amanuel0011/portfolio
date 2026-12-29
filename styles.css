@@ -1145,35 +1145,6 @@ html[data-theme="dark"] .icon-moon { display: none; }
   background: var(--accent);
 }
 
-.research-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-  margin-top: 18px;
-  padding: 24px 27px;
-  border-radius: var(--radius-lg);
-  background: var(--ink);
-  color: var(--bg);
-}
-.research-strip .mono { display: block; margin-bottom: 5px; color: var(--bg); opacity: 0.62; }
-.research-strip p { font-size: 0.9rem; font-weight: 500; }
-.research-strip .chip-row { margin-top: 0; padding-top: 0; justify-content: flex-end; }
-.research-strip .chip-row span {
-  background: transparent;
-  border-color: currentColor;
-  color: var(--bg);
-  opacity: 0.82;
-}
-html[data-theme="dark"] .research-strip {
-  background: var(--surface-2);
-  color: var(--ink);
-  border: 1px solid var(--line);
-}
-html[data-theme="dark"] .research-strip .mono { color: var(--accent); opacity: 1; }
-html[data-theme="dark"] .research-strip .chip-row span { color: var(--ink-2); border-color: var(--line); opacity: 1; }
-
 /* Education
    ========================================================================== */
 
@@ -1220,53 +1191,6 @@ html[data-theme="dark"] .research-strip .chip-row span { color: var(--ink-2); bo
 }
 .edu-org { margin: 6px 0 12px; color: var(--accent); font-size: 0.82rem; font-weight: 600; line-height: 1.45; }
 .edu-card > p:last-child { color: var(--ink-2); font-size: 0.88rem; line-height: 1.62; }
-
-.research-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: 32px;
-  align-items: end;
-  margin-top: 16px;
-  padding: 30px;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  background:
-    radial-gradient(circle at 100% 100%, rgba(143, 226, 205, 0.16), transparent 46%),
-    var(--featured-bg);
-  color: var(--featured-ink);
-}
-.research-card::before {
-  content: "";
-  position: absolute;
-  top: -90px;
-  right: 13%;
-  width: 210px;
-  height: 210px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 50%;
-  box-shadow: 0 0 0 32px rgba(255, 255, 255, 0.025), 0 0 0 64px rgba(255, 255, 255, 0.015);
-  pointer-events: none;
-}
-.research-card > * { position: relative; z-index: 1; }
-.research-card .mono { color: #8fe2cd; }
-.research-card h3 {
-  max-width: 16ch;
-  margin: 11px 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.55rem, 2.7vw, 2.25rem);
-  font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  color: var(--featured-ink);
-}
-.research-card p { max-width: 52ch; color: rgba(243, 239, 230, 0.68); font-size: 0.9rem; line-height: 1.65; }
-.research-card .chip-row { margin-top: 0; padding-top: 0; justify-content: flex-end; }
-.research-card .chip-row span {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.11);
-  color: rgba(243, 239, 230, 0.8);
-}
 
 /* Contact
    ========================================================================== */
@@ -1406,9 +1330,6 @@ html[data-theme="dark"] .research-strip .chip-row span { color: var(--ink-2); bo
   .project-card { min-height: 300px; }
 
   .edu-grid { grid-template-columns: 1fr; }
-  .research-card { grid-template-columns: 1fr; align-items: start; gap: 21px; }
-  .research-card .chip-row { justify-content: flex-start; }
-
   .contact-grid { grid-template-columns: 1fr; }
   .contact-copy h2 { max-width: 14ch; }
 }
@@ -1454,12 +1375,8 @@ html[data-theme="dark"] .research-strip .chip-row span { color: var(--ink-2); bo
   .project-card .chip-row { padding-top: 18px; }
 
   .skills-grid { grid-template-columns: 1fr; }
-  .research-strip { align-items: flex-start; flex-direction: column; padding: 22px; }
-  .research-strip .chip-row { justify-content: flex-start; }
-
   .edu-card { padding: 22px; }
   .edu-top { align-items: flex-start; flex-direction: column; gap: 8px; }
-  .research-card { padding: 24px 21px; }
 
   .contact-section { padding-top: 64px; }
   .contact-card { padding: 6px 18px; }

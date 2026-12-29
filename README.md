@@ -9,7 +9,7 @@ A responsive, dependency-free personal portfolio for **Amanuel Andarge Bekele**,
 - Experience timeline: Ducka Labs, Ethiopian Artificial Intelligence Institute, INSA
 - Ducka Labs portfolio covering Anchor Financials, Anchor Coffee ERP, pharmaceutical and aluminium ERPs, healthcare, education, pharmacy SaaS, real estate and construction
 - Filterable selected-work grid (Finance / Industry / Enterprise / Public sector)
-- Technical skills, research interests and education
+- Technical skills and education
 - Downloadable CV (`assets/Amanuel_Andarge_Bekele_CV_AScI_2027.pdf`)
 - Light / dark theme toggle with saved preference
 - Mobile navigation, scroll reveal, scroll progress bar, copy-email button
