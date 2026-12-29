@@ -570,18 +570,6 @@ html[data-theme="dark"] .icon-moon { display: none; }
   font-size: 0.88rem;
   line-height: 1.58;
 }
-.visual-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 15px;
-  color: #8fe2cd;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-}
-.visual-link:hover { color: #ffffff; }
-
 .module-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -622,8 +610,7 @@ html[data-theme="dark"] .icon-moon { display: none; }
 }
 .visual-stack li span { color: var(--muted); font-weight: 500; font-size: 0.7rem; }
 
-.visual-cta {
-  position: relative;
+.visual-domains {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -634,30 +621,25 @@ html[data-theme="dark"] .icon-moon { display: none; }
   color: var(--accent-ink);
   box-shadow: 0 14px 34px rgba(12, 107, 88, 0.22);
 }
-.visual-cta .mono { color: inherit; opacity: 0.7; font-size: 0.62rem; }
-.visual-cta p { max-width: 17ch; font-size: 0.86rem; font-weight: 600; line-height: 1.36; }
-.arrow-circle {
-  position: absolute;
-  right: 16px;
-  bottom: 15px;
-  display: grid;
-  place-items: center;
-  width: 31px;
-  height: 31px;
+.visual-domains .mono { color: inherit; opacity: 0.7; font-size: 0.62rem; }
+.domain-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+.domain-tags span {
+  padding: 5px 9px;
   border: 1px solid currentColor;
-  border-radius: 50%;
-  font-size: 0.86rem;
-  opacity: 0.75;
-  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.2;
+  opacity: 0.88;
 }
-.visual-cta:hover .arrow-circle {
-  transform: translate(3px, -3px);
-  background: var(--accent-ink);
-  color: var(--accent);
-  opacity: 1;
-}
-.visual-cta:hover { transform: translateY(-3px); }
-.visual-main:hover, .visual-stack:hover { transform: translateY(-3px); }
+.visual-main:hover,
+.visual-stack:hover,
+.visual-domains:hover { transform: translateY(-3px); }
 
 /* Ticker
    ========================================================================== */
@@ -1352,8 +1334,7 @@ html[data-theme="dark"] .icon-moon { display: none; }
 
   .hero-visual { grid-template-columns: 1fr; }
   .visual-main { grid-column: auto; min-height: 310px; padding: 22px; }
-  .visual-stack, .visual-cta { min-height: 142px; }
-  .visual-cta p { max-width: 24ch; }
+  .visual-stack, .visual-domains { min-height: 142px; }
   .module-grid { max-width: none; }
 
   .section { padding: 64px 0; }
