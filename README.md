@@ -7,7 +7,8 @@ A responsive, dependency-free personal portfolio for **Amanuel Andarge Bekele**,
 - Editorial-style hero with current work at Ducka Labs / Anchor Financials
 - About section with core strengths
 - Experience timeline: Ducka Labs, Ethiopian Artificial Intelligence Institute, INSA
-- Filterable selected-work grid (Fintech / Public sector / Enterprise)
+- Ducka Labs portfolio covering Anchor Financials, Anchor Coffee ERP, pharmaceutical and aluminium ERPs, healthcare, education, pharmacy SaaS, real estate and construction
+- Filterable selected-work grid (Finance / Industry / Enterprise / Public sector)
 - Technical skills, research interests and education
 - Downloadable CV (`assets/Amanuel_Andarge_Bekele_CV_AScI_2027.pdf`)
 - Light / dark theme toggle with saved preference
@@ -49,4 +50,4 @@ The site is static, so it can be published as-is with GitHub Pages, Netlify, Ver
 - Update the CV by replacing `assets/Amanuel_Andarge_Bekele_CV_AScI_2027.pdf`.
 - Contact details and links live in `index.html`.
 - Colours, typography and theme tokens live at the top of `styles.css`.
-- Projects are plain HTML cards; add `data-category="fintech|public|enterprise"` to include a project in the filters.
+- Projects are plain HTML cards; add `data-category="finance|industry|enterprise|public"` to include a project in the filters.
